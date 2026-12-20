@@ -8,4 +8,4 @@
 * `script.js`
 
 ## GitHub Pages
-https://<ТВОЙ-ЛОГИН>.github.io/<НАЗВАНИЕ-РЕПОЗИТОРИЯ>/
+https://aligilib2008-collab.github.io/responsive-solutions-2r1-/
